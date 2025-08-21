@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "success",
+  "data": [
+    {
+		"store": {
+		"id":0,
+        "shopId": "SHP_20250521_002",
+		"type": "水果",
+        "shopName": "鲜果时光·现切果盒",
+        "coverImg": "/static/生成水果店图片.png",
+        "deliveryInfo": {
+          "minOrder": 25,
+          "deliveryFee": 10,
+          "deliveryTime": "25-35分钟"
+        },
+        "rating": 4.9,
+        "monthlySales": 2124
+      },
+      "dishes": [
+        {"dishId": "FRUIT_001", "name": "泰国金枕榴莲", "price": 98, "image": "/static/shuiguo/泰国金枕榴莲.png", "sales": 234},
+        {"dishId": "FRUIT_002", "name": "澳洲阳光橙", "price": 18, "image": "/static/shuiguo/澳洲阳光橙.png", "sales": 567},
+        {"dishId": "FRUIT_101", "name": "缤纷鲜果盒", "price": 68, "image": "/static/shuiguo/缤纷鲜果盒.png", "sales": 891},
+        {"dishId": "FRUIT_102", "name": "维C能量盒", "price": 45, "image": "/static/shuiguo/维C能量盒.png", "sales": 432}
+      ]
+    },
+    {
+      "store": {
+		"id":1,
+        "shopId": "SHP_20250521_003",
+        "shopName": "美式火焰汉堡工坊",
+		"type": "快餐",
+        "coverImg": "/static/hanbao.png",
+        "deliveryInfo": {
+          "minOrder": 30,
+          "deliveryFee": 5,
+          "deliveryTime": "40-50分钟"
+        },
+        "rating": 4.7,
+        "monthlySales": 2280
+      },
+      "dishes": [
+        {"dishId": "BURGER_001", "name": "双层芝士牛肉堡", "price": 42, "image": "/static/kuaicang/双层芝士牛肉堡.png", "sales": 689},
+        {"dishId": "BURGER_002", "name": "培根太阳蛋汉堡", "price": 38, "image": "/static/kuaicang/培根太阳蛋汉堡.png", "sales": 456},
+        {"dishId": "SIDE_001", "name": "美式粗薯条", "price": 15, "image": "/static/kuaicang/美式粗薯条.png", "sales": 789},
+        {"dishId": "SIDE_002", "name": "洋葱圈（6个装）", "price": 18, "image": "/static/kuaicang/洋葱圈（6个装）.png", "sales": 346}
+      ]
+    },
+    {
+      "store": {
+		"id":2,
+        "shopId": "SHP_20250521_004",
+        "shopName": "零嘴研究所",
+		"type": "零食",
+        "coverImg": "/static/零食店.png",
+        "deliveryInfo": {
+          "minOrder": 15,
+          "deliveryFee": 2,
+          "deliveryTime": "20-30分钟"
+        },
+        "rating": 4.6,
+        "monthlySales": 1245
+      },
+      "dishes": [
+        {"dishId": "SNACK_001", "name": "混合坚果礼包", "price": 28, "image": "/static/lingshi/混合坚果礼包.png", "sales": 1245}
+      ]
+    },
+    {
+      "store": {
+		"id":3,
+        "shopId": "SHP_20250521_005",
+        "shopName": "早安·现磨豆浆",
+		"type": "早餐",
+        "coverImg": "/static/早餐店.png",
+        "deliveryInfo": {
+          "minOrder": 12,
+          "deliveryFee": 3,
+          "deliveryTime": "15-25分钟"
+        },
+        "rating": 4.5,
+        "monthlySales": 2897
+      },
+      "dishes": [
+        {"dishId": "BREAK_001", "name": "八宝养生粥", "price": 6, "image": "/static/zaochan/八宝养生粥.png", "sales": 2897}
+      ]
+    },
+    {
+      "store": {
+		"id":4,
+        "shopId": "SHP_20250521_006",
+        "shopName": "茶言蜜语·鲜奶茶",
+		"type": "饮品",
+        "coverImg": "/static/饮品店.png",
+        "deliveryInfo": {
+          "minOrder": 18,
+          "deliveryFee": 0,
+          "deliveryTime": "25-35分钟"
+        },
+        "rating": 4.9,
+        "monthlySales": 1789
+      },
+      "dishes": [
+        {"dishId": "TEA_001", "name": "白桃乌龙奶盖", "price": 19, "image": "/static/白桃乌龙奶盖.png", "sales": 1789}
+      ]
+    }
+  ]
+}

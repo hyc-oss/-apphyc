@@ -1,0 +1,105 @@
+{
+    "shopId": "SHP_20250521_001",  
+    "shopName": "福来小馆·湘味小炒",  
+    "shopDesc": "10年湘菜老灶，精选湖南农家食材",  
+    "coverImg": "https://picsum.photos/600/400?random=1",  
+    "businessHours": "09:00-22:00",  
+    "deliveryInfo": {  
+      "minOrder": 20,  
+      "deliveryFee": 3,  
+      "deliveryTime": "30-40分钟",  
+      "support": ["准时达", "无接触配送"]  
+    },
+    "rating": { 
+      "overall": 4.8,  
+      "ratingCount": 1234,  
+      "taste": 4.9,  
+      "packaging": 4.7  
+    },
+    "serviceTags": ["可开发票", "支持在线支付", "明厨亮灶"],  
+    "activity": [  
+      {
+        "type": "满减",
+        "desc": "满50减10，满100减25"
+      },
+      {
+        "type": "新客",
+        "desc": "新用户下单立减5元"
+      },
+      {
+        "type": "折扣",
+        "desc": "招牌辣椒炒肉限时8折"
+      }
+    ],
+    "categories": [  
+      {
+        "categoryId": "CAT_001",
+        "categoryName": "招牌必点",
+        "dishes": [  
+          {
+            "dishId": "DISH_001",
+            "name": "辣椒炒肉",
+            "desc": "湖南土猪肉+樟树港辣椒，锅气十足",
+            "price": 38,
+            "originalPrice": 45,  
+            "monthSales": 897,  
+            "img": "https://picsum.photos/300/200?random=2",  
+            "isRecommended": true  
+          },
+          {
+            "dishId": "DISH_002",
+            "name": "香煎臭豆腐",
+            "desc": "长沙老手艺，外脆里嫩爆汁",
+            "price": 22,
+            "monthSales": 562,
+            "img": "https://picsum.photos/300/200?random=3"
+          },
+          {
+            "dishId": "DISH_004",
+            "name": "剁椒鱼头",
+            "desc": "千岛湖胖头鱼+特制剁椒，鱼肉鲜嫩",
+            "price": 68,
+            "originalPrice": 78,
+            "monthSales": 432,
+            "img": "https://picsum.photos/300/200?random=5",
+            "isRecommended": true
+          },
+          {
+            "dishId": "DISH_005",
+            "name": "外婆菜炒鸡蛋",
+            "desc": "湘西外婆菜+农家土鸡蛋，香酥下饭",
+            "price": 26,
+            "monthSales": 321,
+            "img": "https://picsum.photos/300/200?random=6"
+          }
+        ]
+      },
+      {
+        "categoryId": "CAT_002",
+        "categoryName": "米饭主食",
+        "dishes": [
+          {
+            "dishId": "DISH_003",
+            "name": "攸县香干炒腊肉",
+            "desc": "烟熏腊肉+攸县香干，配米饭一绝",
+            "price": 28,
+            "monthSales": 345,
+            "img": "https://picsum.photos/300/200?random=4"
+          },
+          {
+            "dishId": "DISH_006",
+            "name": "湘西土匪鸡",
+            "desc": "散养土鸡+秘制辣酱，麻辣过瘾",
+            "price": 42,
+            "monthSales": 278,
+            "img": "https://picsum.photos/300/200?random=7"
+          }
+        ]
+      }
+    ],
+    "featureTags": ["回头客TOP1", "食材每日现采", "辣度可选"], 
+    "contact": {  
+      "phone": "138-1234-5678",
+      "address": "北京市朝阳区朝阳路123号福来小馆"
+    }
+  }
